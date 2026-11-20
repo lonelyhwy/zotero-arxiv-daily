@@ -2,8 +2,7 @@ name: Send emails daily
 on:
   workflow_dispatch:
   schedule:
-    - cron: '10 12 * * *'
-      timezone: 'Asia/Shanghai'
+    - cron: '10 4 * * *'
 
 jobs:
   calculate-and-send:
